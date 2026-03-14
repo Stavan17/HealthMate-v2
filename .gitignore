@@ -1,0 +1,105 @@
+# -------------------------
+# OS / Editor files
+# -------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------
+# Node / Frontend
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.lock
+dist/
+build/
+.cache/
+.cache-loader/
+coverage/
+*.tsbuildinfo
+
+# React/Next/Vite-style outputs (just in case)
+.next/
+out/
+.vercel/
+.storybook/
+
+# -------------------------
+# Python / Backend
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env.bak
+.venv/
+env/
+ENV/
+env.bak/
+
+# Python packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# -------------------------
+# Jupyter / Notebooks
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# -------------------------
+# Logs / Misc
+# -------------------------
+*.log
+logs/
+log/
+*.pid
+
+# Local config/secrets
+*.local
+*.secret
+secrets/
